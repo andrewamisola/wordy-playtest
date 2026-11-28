@@ -1,0 +1,1 @@
+import{In as e,Ln as t}from"./index-BuLBz5ea.js";var n=2,r=new WeakSet;function i(i){let a=()=>{let e=Math.min(Math.max(window.devicePixelRatio||1,1),n)*t().scale;i.setHardwareScalingLevel(1/e)};a(),!r.has(i)&&(r.add(i),window.addEventListener(e,a),i.onDisposeObservable.add(()=>window.removeEventListener(e,a)))}export{i as t};
